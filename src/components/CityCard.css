@@ -1,0 +1,36 @@
+.city-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+/* Image */
+.city-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Hover effect */
+.city-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Overlay */
+.city-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 15px;
+
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+}
+
+/* City name */
+.city-overlay h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}

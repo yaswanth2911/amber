@@ -1,0 +1,55 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+
+  padding: 50px 80px;
+  background: #f9f9f9;
+}
+
+/* Card */
+.stat-card {
+  text-align: left;
+}
+
+.icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.stat-card h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Trustpilot */
+.trust {
+  text-align: left;
+}
+
+.trust-title {
+  margin-bottom: 10px;
+}
+
+.stars span {
+  font-size: 20px;
+  color: green;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}

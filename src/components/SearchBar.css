@@ -1,0 +1,53 @@
+.searchbar {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 50px;
+}
+
+/* Input */
+.searchbar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 50px;
+}
+
+/* Button */
+.searchbar button {
+  background: #ff385c;
+  border: none;
+  color: white;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* 🔥 Large (Hero) */
+.searchbar.large {
+  max-width: 600px;
+  margin: auto;
+  padding: 8px;
+}
+
+.searchbar.large button {
+  padding: 12px 16px;
+  font-size: 16px;
+}
+
+/* 🔥 Small (Navbar) */
+.searchbar.small {
+  width: 350px;
+  padding: 4px 8px;
+  background: #f5f5f5;
+}
+
+.searchbar.small input {
+  font-size: 14px;
+}
+
+.searchbar.small button {
+  padding: 8px 10px;
+  font-size: 14px;
+}
